@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.7.10 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [3d45245](https://github.com/corejslib/webpack/commit/3d45245); 👬 zdm)
+
+Compare with the previous release: [v1.7.9...v1.7.10](https://github.com/corejslib/webpack/compare/v1.7.9...v1.7.10)
+
 ### v1.7.9 (2026-11-24)
 
 **Bug fixes**:
