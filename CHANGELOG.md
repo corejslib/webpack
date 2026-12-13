@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.7.11 (2026-12-13)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use async load env (● [7b5b8c1](https://github.com/corejslib/webpack/commit/7b5b8c1); 👬 zdm)
+
+Compare with the previous release: [v1.7.10...v1.7.11](https://github.com/corejslib/webpack/compare/v1.7.10...v1.7.11)
+
 ### v1.7.10 (2026-11-30)
 
 **Other changes**:
