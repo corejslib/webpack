@@ -1,6 +1,6 @@
 {
     "name": "@corejslib/webpack",
-    "version": "1.7.11",
+    "version": "1.7.12",
     "description": "Webpack wrapper",
     "keywords": [
         "webpack"

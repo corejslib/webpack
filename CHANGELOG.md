@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.7.12 (2026-12-19)
+
+**Other changes**:
+
+- chore: update webpack config (● [ec56d52](https://github.com/corejslib/webpack/commit/ec56d52); 👬 zdm)
+
+Compare with the previous release: [v1.7.11...v1.7.12](https://github.com/corejslib/webpack/compare/v1.7.11...v1.7.12)
+
 ### v1.7.11 (2026-12-13)
 
 **Bug fixes**:
