@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.9.0 (2026-12-20)
+
+**New features**:
+
+- \[MINOR] feat: add configurable history api fallback (● [8ddd5b5](https://github.com/corejslib/webpack/commit/8ddd5b5); 👬 zdm)
+
+Compare with the previous release: [v1.8.0...v1.9.0](https://github.com/corejslib/webpack/compare/v1.8.0...v1.9.0)
+
 ### v1.8.0 (2026-12-20)
 
 **New features**:
