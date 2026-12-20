@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.8.0 (2026-12-20)
+
+**New features**:
+
+- \[MINOR] feat: support history api bypass patterns (● [35a0a22](https://github.com/corejslib/webpack/commit/35a0a22); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: capture history API fallback option for proxy context (● [1f0e268](https://github.com/corejslib/webpack/commit/1f0e268); 👬 zdm)
+
+- \[PATCH] fix: fix proxy context (● [943d635](https://github.com/corejslib/webpack/commit/943d635), [ffd1f64](https://github.com/corejslib/webpack/commit/ffd1f64); 👬 zdm)
+
+- \[PATCH] fix: prevent navigation requests from proxying (● [e266e11](https://github.com/corejslib/webpack/commit/e266e11); 👬 zdm)
+
+Compare with the previous release: [v1.7.12...v1.8.0](https://github.com/corejslib/webpack/compare/v1.7.12...v1.8.0)
+
 ### v1.7.12 (2026-12-19)
 
 **Other changes**:
