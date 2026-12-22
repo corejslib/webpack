@@ -1,5 +1,8 @@
 env: ~
 
-build: ~
+build:
+  webpackDevServer:
+    historyApiFallback: false
+    historyApiBypassPatterns: ~
 
 config: ~
