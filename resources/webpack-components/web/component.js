@@ -11,14 +11,14 @@ import WebpackComponent from "#lib/component";
 
 export default class extends WebpackComponent {
 
+    // static
+    static get location () {
+        return import.meta.dirname;
+    }
+
     // properties
     get isEnabled () {
         return super.isEnabled;
-    }
-
-    // public
-    validateEnv ( env ) {
-        return super.validateEnv( env ) || this._validateEnv( env, import.meta.url );
     }
 
     // protected

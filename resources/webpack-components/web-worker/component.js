@@ -7,6 +7,11 @@ import WebpackComponent from "#lib/component";
 export default class extends WebpackComponent {
     #tmpPath = new TmpDir();
 
+    // static
+    static get location () {
+        return import.meta.dirname;
+    }
+
     // properties
     get buildLevel () {
         return 10;
@@ -24,11 +29,6 @@ export default class extends WebpackComponent {
 
     get webpackEntryFilename () {
         throw "webpackEntryFilename is required";
-    }
-
-    // public
-    validateEnv ( env ) {
-        return super.validateEnv( env ) || this._validateEnv( env, import.meta.url );
     }
 
     // protected
