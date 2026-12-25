@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.10.0 (2026-12-25)
+
+**New features**:
+
+- \[MINOR] feat: allow all dev server origins (● [9684363](https://github.com/corejslib/webpack/commit/9684363); 👬 zdm)
+
+Compare with the previous release: [v1.9.1...v1.10.0](https://github.com/corejslib/webpack/compare/v1.9.1...v1.10.0)
+
 ### v1.9.1 (2026-12-25)
 
 **Bug fixes**:
