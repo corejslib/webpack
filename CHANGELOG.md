@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.9.1 (2026-12-25)
+
+**Bug fixes**:
+
+- \[PATCH] fix: disable historyApiFallback by default (● [d07f7a9](https://github.com/corejslib/webpack/commit/d07f7a9); 👬 zdm)
+
+- \[PATCH] fix: remove @resources alias (● [d8a3a5a](https://github.com/corejslib/webpack/commit/d8a3a5a); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: centralize component config loading (● [c648e14](https://github.com/corejslib/webpack/commit/c648e14); 👬 zdm)
+
+- \[PATCH] refactor: replace var with let for errors (● [45605df](https://github.com/corejslib/webpack/commit/45605df); 👬 zdm)
+
+Compare with the previous release: [v1.9.0...v1.9.1](https://github.com/corejslib/webpack/compare/v1.9.0...v1.9.1)
+
 ### v1.9.0 (2026-12-20)
 
 **New features**:
