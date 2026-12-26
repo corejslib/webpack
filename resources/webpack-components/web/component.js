@@ -44,7 +44,7 @@ export default class extends WebpackComponent {
 
             "output": {
                 "path": this.outputPath,
-                "publicPath": "auto",
+                "publicPath": "/",
                 "filename": "js/[name].[contenthash].js",
                 "chunkFilename": "js/[name].[contenthash].js",
                 "hashDigestLength": 8,
