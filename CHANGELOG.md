@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.12.0 (2026-12-27)
+
+**New features**:
+
+- \[MINOR] feat: add corejslib webpack split chunk (● [9bbd009](https://github.com/corejslib/webpack/commit/9bbd009); 👬 zdm)
+
+Compare with the previous release: [v1.11.0...v1.12.0](https://github.com/corejslib/webpack/compare/v1.11.0...v1.12.0)
+
 ### v1.11.0 (2026-12-27)
 
 **New features**:
