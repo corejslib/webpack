@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.10.3 (2026-12-27)
+
+**Bug fixes**:
+
+- \[PATCH] fix: correct production flag and css loader setup (● [fe5bca3](https://github.com/corejslib/webpack/commit/fe5bca3); 👬 zdm)
+
+- \[PATCH] fix: process javascript modules consistently in the webpack loader chain (● [0862262](https://github.com/corejslib/webpack/commit/0862262); 👬 zdm)
+
+- \[PATCH] fix: update webpack cache identity and build experiments (● [bed1f10](https://github.com/corejslib/webpack/commit/bed1f10); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: extract webpack define plugin options (● [d81114d](https://github.com/corejslib/webpack/commit/d81114d); 👬 zdm)
+
+Compare with the previous release: [v1.10.2...v1.10.3](https://github.com/corejslib/webpack/compare/v1.10.2...v1.10.3)
+
 ### v1.10.2 (2026-12-27)
 
 **Code refactoring**:
