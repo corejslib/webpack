@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.10.2 (2026-12-27)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: extract CSS webpack rule into component (● [2196214](https://github.com/corejslib/webpack/commit/2196214); 👬 zdm)
+
+Compare with the previous release: [v1.10.1...v1.10.2](https://github.com/corejslib/webpack/compare/v1.10.1...v1.10.2)
+
 ### v1.10.1 (2026-12-26)
 
 **Bug fixes**:
