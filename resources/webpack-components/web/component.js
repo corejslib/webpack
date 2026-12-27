@@ -34,7 +34,6 @@ export default class extends WebpackComponent {
             "experiments": {
                 "asyncWebAssembly": true,
                 "layers": true,
-                "topLevelAwait": true,
             },
             "cache": this.webpackCacheOptions,
 
