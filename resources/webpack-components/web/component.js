@@ -2,7 +2,6 @@ import CopyPlugin from "copy-webpack-plugin";
 import CssMinimizerPlugin from "css-minimizer-webpack-plugin";
 import HtmlPlugin from "html-webpack-plugin";
 import MiniCssExtractPlugin from "mini-css-extract-plugin";
-import webpack from "webpack";
 import * as json5 from "#core/json5";
 import PoFile from "#core/locale/po-file";
 import * as yaml from "#core/yaml";
@@ -98,7 +97,7 @@ export default class extends WebpackComponent {
                 },
 
                 "minimizer": [
-                    this.webpackTerserPlugin,
+                    this._getTerserPlugin(),
 
                     new CssMinimizerPlugin( {
                         "parallel": true,
@@ -213,7 +212,7 @@ export default class extends WebpackComponent {
                     "chunkFilename": `${ this.assetsPath }/css/[name].[contenthash].css`,
                 } ),
 
-                new webpack.DefinePlugin( this._getDefinePluginOptions() ),
+                this._getDefinePlugin(),
 
                 new HtmlPlugin( {
                     "scriptLoading": "defer",

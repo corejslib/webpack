@@ -84,7 +84,7 @@ export default class extends WebpackComponent {
                     },
                 },
 
-                "minimizer": [ this.webpackTerserPlugin ],
+                "minimizer": [ this._getTerserPlugin() ],
                 "runtimeChunk": true,
             },
 
@@ -120,7 +120,7 @@ export default class extends WebpackComponent {
 
             "plugins": [
 
-                // new webpack.DefinePlugin( this._getDefinePluginOptions() ),
+                // this._getDefinePlugin(),
                 //
                 // new CopyPlugin( {
                 //     "patterns": [
