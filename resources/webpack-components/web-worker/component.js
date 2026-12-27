@@ -121,10 +121,7 @@ export default class extends WebpackComponent {
                     },
                 },
 
-                new webpack.DefinePlugin( {
-                    "process.env": this.webpackProcessEnv,
-                    "process._APP_CONFIG_PLACEHOLDER": this.webpackAppConfig,
-                } ),
+                new webpack.DefinePlugin( this.getDefinePluginOptions() ),
             ],
         };
     }
