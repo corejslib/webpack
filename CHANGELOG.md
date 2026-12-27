@@ -1,5 +1,29 @@
 # Changelog
 
+### v1.11.0 (2026-12-27)
+
+**New features**:
+
+- \[MINOR] feat: add web worker asset handling (● [f4ef3b3](https://github.com/corejslib/webpack/commit/f4ef3b3); 👬 zdm)
+
+- \[MINOR] feat: add webpack performance size limits (● [144dadf](https://github.com/corejslib/webpack/commit/144dadf); 👬 zdm)
+
+- \[MINOR] feat: enable babel polyfill configuration (● [f8440c0](https://github.com/corejslib/webpack/commit/f8440c0); 👬 zdm)
+
+- \[MINOR] feat: organize emitted webpack assets under assets directory (● [ede4c3f](https://github.com/corejslib/webpack/commit/ede4c3f); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: improve webpack cache versioning (● [e39b6ce](https://github.com/corejslib/webpack/commit/e39b6ce); 👬 zdm)
+
+- \[PATCH] fix: increase css-loader importLoaders value (● [ccd165c](https://github.com/corejslib/webpack/commit/ccd165c); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove explicit terser compression settings (● [34059ed](https://github.com/corejslib/webpack/commit/34059ed); 👬 zdm)
+
+Compare with the previous release: [v1.10.4...v1.11.0](https://github.com/corejslib/webpack/compare/v1.10.4...v1.11.0)
+
 ### v1.10.4 (2026-12-27)
 
 **Code refactoring**:
