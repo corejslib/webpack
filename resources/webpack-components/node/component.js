@@ -120,7 +120,7 @@ export default class extends WebpackComponent {
 
             "plugins": [
 
-                // new webpack.DefinePlugin( this.getDefinePluginOptions() ),
+                // new webpack.DefinePlugin( this._getDefinePluginOptions() ),
                 //
                 // new CopyPlugin( {
                 //     "patterns": [

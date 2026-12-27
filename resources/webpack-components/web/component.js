@@ -213,7 +213,7 @@ export default class extends WebpackComponent {
                     "chunkFilename": `${ this.assetsPath }/css/[name].[contenthash].css`,
                 } ),
 
-                new webpack.DefinePlugin( this.getDefinePluginOptions() ),
+                new webpack.DefinePlugin( this._getDefinePluginOptions() ),
 
                 new HtmlPlugin( {
                     "scriptLoading": "defer",

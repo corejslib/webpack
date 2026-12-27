@@ -121,7 +121,7 @@ export default class extends WebpackComponent {
                     },
                 },
 
-                new webpack.DefinePlugin( this.getDefinePluginOptions() ),
+                new webpack.DefinePlugin( this._getDefinePluginOptions() ),
             ],
         };
     }
