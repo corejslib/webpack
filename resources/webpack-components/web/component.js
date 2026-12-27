@@ -115,7 +115,6 @@ export default class extends WebpackComponent {
                             // web workers *.worker.js
                             {
                                 "test": /\.worker\.[cm]?js$/v,
-
                                 "type": "asset/resource",
                                 "generator": {
                                     "filename": "[name].[hash][ext][query]",
