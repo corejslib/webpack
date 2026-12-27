@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.10.4 (2026-12-27)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: use getDefinePluginOptions for webpack configs (● [508d60e](https://github.com/corejslib/webpack/commit/508d60e); 👬 zdm)
+
+Compare with the previous release: [v1.10.3...v1.10.4](https://github.com/corejslib/webpack/compare/v1.10.3...v1.10.4)
+
 ### v1.10.3 (2026-12-27)
 
 **Bug fixes**:
