@@ -2,7 +2,6 @@ import CopyPlugin from "copy-webpack-plugin";
 import CssMinimizerPlugin from "css-minimizer-webpack-plugin";
 import HtmlPlugin from "html-webpack-plugin";
 import MiniCssExtractPlugin from "mini-css-extract-plugin";
-import { VueLoaderPlugin } from "vue-loader";
 import webpack from "webpack";
 import * as json5 from "#core/json5";
 import PoFile from "#core/locale/po-file";
@@ -60,7 +59,7 @@ export default class extends WebpackComponent {
                     "crypto": false,
                 },
 
-                "extensions": [ ".js", ".mjs", ".cjs", ".vue", ".json", ".yaml", ".po", ".wasm", ".jsx" ],
+                "extensions": [ ".js", ".mjs", ".cjs", ".json", ".yaml", ".po", ".wasm", ".jsx" ],
 
                 "modules": this.webpackResolveModules,
             },
@@ -133,27 +132,6 @@ export default class extends WebpackComponent {
                         ],
                     },
 
-                    // vue
-                    {
-                        "test": /\.vue$/v,
-                        "use": [
-                            {
-                                "loader": "vue-loader",
-                                "options": {
-
-                                    // XXX "babelParserPlugins": ["jsx", "classProperties", "decorators-legacy"],
-                                    "compilerOptions": {
-                                        "isCustomElement": tag => tag.startsWith( "ext-" ),
-                                    },
-                                },
-                            },
-                            {
-                                "loader": "webpack-preprocessor-loader",
-                                "options": this.webpackPreprocessorOptions,
-                            },
-                        ],
-                    },
-
                     // images
                     {
                         "test": /\.(png|jpe?g|gif|webp|avif|svg)(\?.*)?$/v,
@@ -208,23 +186,12 @@ export default class extends WebpackComponent {
             },
 
             "plugins": [
-                new VueLoaderPlugin(),
-
                 new MiniCssExtractPlugin( {
                     "filename": "css/[name].[contenthash].css",
                     "chunkFilename": "css/[name].[contenthash].css",
                 } ),
 
-                new webpack.DefinePlugin( {
-
-                    // https://vuejs.org/api/compile-time-flags.html
-                    "__VUE_OPTIONS_API__": "true",
-                    "__VUE_PROD_DEVTOOLS__": "false",
-                    "__VUE_PROD_HYDRATION_MISMATCH_DETAILS__": "false",
-
-                    "process.env": this.webpackProcessEnv,
-                    "process._APP_CONFIG_PLACEHOLDER": this.webpackAppConfig,
-                } ),
+                new webpack.DefinePlugin( this.getDefinePluginOptions() ),
 
                 new HtmlPlugin( {
                     "scriptLoading": "defer",
