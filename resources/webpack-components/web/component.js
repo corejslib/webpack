@@ -1,7 +1,6 @@
 import CopyPlugin from "copy-webpack-plugin";
 import CssMinimizerPlugin from "css-minimizer-webpack-plugin";
 import HtmlPlugin from "html-webpack-plugin";
-import MiniCssExtractPlugin from "mini-css-extract-plugin";
 import * as json5 from "#core/json5";
 import PoFile from "#core/locale/po-file";
 import * as yaml from "#core/yaml";
@@ -207,10 +206,7 @@ export default class extends WebpackComponent {
             },
 
             "plugins": [
-                new MiniCssExtractPlugin( {
-                    "filename": `${ this.assetsPath }/css/[name].[contenthash].css`,
-                    "chunkFilename": `${ this.assetsPath }/css/[name].[contenthash].css`,
-                } ),
+                this._getMiniCssExtractPlugin(),
 
                 this._getDefinePlugin(),
 
