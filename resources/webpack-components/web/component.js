@@ -1,4 +1,3 @@
-import CssMinimizerPlugin from "css-minimizer-webpack-plugin";
 import * as json5 from "#core/json5";
 import PoFile from "#core/locale/po-file";
 import * as yaml from "#core/yaml";
@@ -94,21 +93,10 @@ export default class extends WebpackComponent {
                 },
 
                 "minimizer": [
-                    this._getTerserPlugin(),
 
-                    new CssMinimizerPlugin( {
-                        "parallel": true,
-                        "minimizerOptions": {
-                            "preset": [
-                                "default",
-                                {
-                                    "discardComments": {
-                                        "removeAll": true,
-                                    },
-                                },
-                            ],
-                        },
-                    } ),
+                    //
+                    this._getTerserPlugin(),
+                    this._getCssMinimizerPlugin(),
                 ],
                 "runtimeChunk": true,
             },
