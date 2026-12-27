@@ -1,6 +1,3 @@
-import * as json5 from "#core/json5";
-import PoFile from "#core/locale/po-file";
-import * as yaml from "#core/yaml";
 import WebpackComponent from "#lib/component";
 
 export default class extends WebpackComponent {
@@ -168,25 +165,13 @@ export default class extends WebpackComponent {
                     this.webpackCssRules,
 
                     // .po
-                    {
-                        "test": /\.po$/v,
-                        "loader": "@corejslib/webpack/loaders/po",
-                        "options": { PoFile },
-                    },
+                    this._getPoLoader(),
 
                     // .json
-                    {
-                        "test": /\.json$/v,
-                        "loader": "@corejslib/webpack/loaders/json",
-                        "options": { json5 },
-                    },
+                    this._getJsonLoader(),
 
                     // .yaml
-                    {
-                        "test": /\.yaml$/v,
-                        "loader": "@corejslib/webpack/loaders/yaml",
-                        "options": { yaml },
-                    },
+                    this._getYamlLoader(),
                 ],
             },
 
