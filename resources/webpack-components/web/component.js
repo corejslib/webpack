@@ -101,7 +101,7 @@ export default class extends WebpackComponent {
             "module": {
                 "rules": [
 
-                    // js
+                    // javascript
                     this._getJavaScriptLoaders(),
 
                     // images

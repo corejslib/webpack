@@ -87,23 +87,8 @@ export default class extends WebpackComponent {
             "module": {
                 "rules": [
 
-                    // js
-                    {
-                        "test": /\.[cm]?jsx?$/v,
-                        "resolve": {
-                            "fullySpecified": false,
-                        },
-                        "use": [
-                            {
-                                "loader": "babel-loader",
-                                "options": this.webpackBabelOptions,
-                            },
-                            {
-                                "loader": "webpack-preprocessor-loader",
-                                "options": this.webpackPreprocessorOptions,
-                            },
-                        ],
-                    },
+                    // javascript
+                    this._getJavaScriptLoaders(),
                 ],
             },
 
