@@ -43,8 +43,8 @@ export default class extends WebpackComponent {
             "output": {
                 "path": this.outputPath,
                 "publicPath": "/",
-                "filename": "js/[name].[contenthash].js",
-                "chunkFilename": "js/[name].[contenthash].js",
+                "filename": `${ this.assetsPath }/js/[name].[contenthash].js`,
+                "chunkFilename": `${ this.assetsPath }/js/[name].[contenthash].js`,
                 "hashDigestLength": 8,
                 "environment": {
                     "asyncFunction": true,
@@ -153,7 +153,7 @@ export default class extends WebpackComponent {
                         "test": /\.(png|jpe?g|gif|webp|avif|svg)(\?.*)?$/v,
                         "type": "asset/resource",
                         "generator": {
-                            "filename": "img/[name].[hash][ext][query]",
+                            "filename": `${ this.assetsPath }/img/[name].[hash][ext][query]`,
                         },
                     },
 
@@ -162,7 +162,7 @@ export default class extends WebpackComponent {
                         "test": /\.(mp4|webm|ogg|mp3|wav|flac|aac)(\?.*)?$/v,
                         "type": "asset/resource",
                         "generator": {
-                            "filename": "media/[name].[hash][ext][query]",
+                            "filename": `${ this.assetsPath }/media/[name].[hash][ext][query]`,
                         },
                     },
 
@@ -171,7 +171,7 @@ export default class extends WebpackComponent {
                         "test": /\.(woff2?|eot|ttf|otf)(\?.*)?$/iv,
                         "type": "asset/resource",
                         "generator": {
-                            "filename": "fonts/[name].[hash][ext][query]",
+                            "filename": `${ this.assetsPath }/fonts/[name].[hash][ext][query]`,
                         },
                     },
 
@@ -203,8 +203,8 @@ export default class extends WebpackComponent {
 
             "plugins": [
                 new MiniCssExtractPlugin( {
-                    "filename": "css/[name].[contenthash].css",
-                    "chunkFilename": "css/[name].[contenthash].css",
+                    "filename": `${ this.assetsPath }/css/[name].[contenthash].css`,
+                    "chunkFilename": `${ this.assetsPath }/css/[name].[contenthash].css`,
                 } ),
 
                 new webpack.DefinePlugin( this.getDefinePluginOptions() ),
