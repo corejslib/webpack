@@ -121,30 +121,14 @@ export default class extends WebpackComponent {
                         "resolve": {
                             "fullySpecified": false,
                         },
-                        "oneOf": [
-
-                            // web workers *.worker.js
+                        "use": [
                             {
-                                "test": /\.worker\.[cm]?js$/v,
-
-                                "type": "asset/resource",
-                                "generator": {
-                                    "filename": "[name].[hash][ext][query]",
-                                },
+                                "loader": "babel-loader",
+                                "options": this.webpackBabelOptions,
                             },
-
-                            // other *.js files
                             {
-                                "use": [
-                                    {
-                                        "loader": "babel-loader",
-                                        "options": this.webpackBabelOptions,
-                                    },
-                                    {
-                                        "loader": "webpack-preprocessor-loader",
-                                        "options": this.webpackPreprocessorOptions,
-                                    },
-                                ],
+                                "loader": "webpack-preprocessor-loader",
+                                "options": this.webpackPreprocessorOptions,
                             },
                         ],
                     },
