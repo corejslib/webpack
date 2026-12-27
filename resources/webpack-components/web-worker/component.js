@@ -114,13 +114,15 @@ export default class extends WebpackComponent {
                     "apply": compiler => {
                         if ( !this.isDevServer ) return;
 
-                        compiler.hooks.assetEmitted.tap( "run", ( file, info ) => {
+                        compiler.hooks.assetEmitted.tapPromise( "run", async ( file, info ) => {
 
                             // store to the tmp path
                             if ( info.targetPath.startsWith( this.tmpPath ) ) {
-                                fs.mkdirSync( path.dirname( info.targetPath ), { "recursive": true } );
+                                await fs.promises.mkdir( path.dirname( info.targetPath ), {
+                                    "recursive": true,
+                                } );
 
-                                fs.writeFileSync( info.targetPath, info.content );
+                                await fs.promises.writeFile( info.targetPath, info.content );
                             }
                         } );
                     },
