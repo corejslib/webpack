@@ -1,6 +1,4 @@
-import CopyPlugin from "copy-webpack-plugin";
 import CssMinimizerPlugin from "css-minimizer-webpack-plugin";
-import HtmlPlugin from "html-webpack-plugin";
 import * as json5 from "#core/json5";
 import PoFile from "#core/locale/po-file";
 import * as yaml from "#core/yaml";
@@ -206,26 +204,12 @@ export default class extends WebpackComponent {
             },
 
             "plugins": [
+
+                //
                 this._getMiniCssExtractPlugin(),
-
                 this._getDefinePlugin(),
-
-                new HtmlPlugin( {
-                    "scriptLoading": "defer",
-                    "template": "public/index.html",
-                    "templateParameters": this.webpackTemplateParams,
-                } ),
-
-                new CopyPlugin( {
-                    "patterns": [
-                        {
-                            "from": "public",
-                            "globOptions": {
-                                "ignore": [ "**/index.html" ],
-                            },
-                        },
-                    ],
-                } ),
+                this._getHtmlPlugin(),
+                this._getCopyPlugin(),
             ],
         };
     }
