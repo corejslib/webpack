@@ -199,45 +199,7 @@ export default class extends WebpackComponent {
                     },
 
                     // css
-                    {
-                        "test": /\.css$/v,
-                        "use": [
-                            this.isDevServer
-                                ? {
-                                    "loader": "vue-style-loader",
-                                    "options": {
-                                        "sourceMap": false,
-                                        "shadowMode": false,
-                                    },
-                                }
-                                : {
-                                    "loader": MiniCssExtractPlugin.loader,
-                                    "options": {
-                                        "esModule": false,
-                                    },
-                                },
-                            {
-                                "loader": "css-loader",
-                                "options": {
-                                    "sourceMap": false,
-                                    "importLoaders": 2,
-                                },
-                            },
-                            {
-                                "loader": "postcss-loader",
-                                "options": {
-                                    "sourceMap": false,
-                                    "postcssOptions": {
-                                        "plugins": {
-                                            "cssnano": {
-                                                "preset": [ "default", { "normalizeWhitespace": false } ],
-                                            },
-                                        },
-                                    },
-                                },
-                            },
-                        ],
-                    },
+                    this.webpackCssRules,
 
                     // .po
                     {
