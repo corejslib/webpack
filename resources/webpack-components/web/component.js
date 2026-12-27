@@ -102,76 +102,28 @@ export default class extends WebpackComponent {
                 "rules": [
 
                     // js
-                    {
-                        "test": /\.[cm]?jsx?$/v,
-                        "resolve": {
-                            "fullySpecified": false,
-                        },
-                        "oneOf": [
-
-                            // web workers *.worker.js
-                            {
-                                "test": /\.worker\.[cm]?js$/v,
-                                "type": "asset/resource",
-                                "generator": {
-                                    "filename": "[name].[hash][ext][query]",
-                                },
-                            },
-
-                            // other *.js files
-                            {
-                                "use": [
-                                    {
-                                        "loader": "babel-loader",
-                                        "options": this.webpackBabelOptions,
-                                    },
-                                    {
-                                        "loader": "webpack-preprocessor-loader",
-                                        "options": this.webpackPreprocessorOptions,
-                                    },
-                                ],
-                            },
-                        ],
-                    },
+                    this._getJavaScriptLoaders(),
 
                     // images
-                    {
-                        "test": /\.(png|jpe?g|gif|webp|avif|svg)(\?.*)?$/v,
-                        "type": "asset/resource",
-                        "generator": {
-                            "filename": `${ this.assetsPath }/img/[name].[hash][ext][query]`,
-                        },
-                    },
+                    this._getImagesLoaders(),
 
                     // media
-                    {
-                        "test": /\.(mp4|webm|ogg|mp3|wav|flac|aac)(\?.*)?$/v,
-                        "type": "asset/resource",
-                        "generator": {
-                            "filename": `${ this.assetsPath }/media/[name].[hash][ext][query]`,
-                        },
-                    },
+                    this._getMediaLoaders(),
 
                     // fonts
-                    {
-                        "test": /\.(woff2?|eot|ttf|otf)(\?.*)?$/iv,
-                        "type": "asset/resource",
-                        "generator": {
-                            "filename": `${ this.assetsPath }/fonts/[name].[hash][ext][query]`,
-                        },
-                    },
+                    this._getFontsLoaders(),
 
                     // css
                     this.webpackCssRules,
 
                     // .po
-                    this._getPoLoader(),
+                    this._getPoLoaders(),
 
                     // .json
-                    this._getJsonLoader(),
+                    this._getJsonLoaders(),
 
                     // .yaml
-                    this._getYamlLoader(),
+                    this._getYamlLoaders(),
                 ],
             },
 
