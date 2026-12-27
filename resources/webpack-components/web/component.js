@@ -114,7 +114,7 @@ export default class extends WebpackComponent {
                     this._getFontsLoaders(),
 
                     // css
-                    this.webpackCssRules,
+                    this._getCssLoaders(),
 
                     // .po
                     this._getPoLoaders(),
