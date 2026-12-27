@@ -75,6 +75,12 @@ export default class extends WebpackComponent {
                             "priority": -10,
                             "chunks": "initial",
                         },
+                        "corejslib": {
+                            "name": "corejslib",
+                            "test": /[\/\\]node_modules[\/\\]@corejslib[\/\\]/v,
+                            "priority": -9,
+                            "chunks": "initial",
+                        },
                         "firebase": {
                             "name": "firebase",
                             "test": /@firebase[\/\\]/v,
