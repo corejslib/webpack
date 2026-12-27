@@ -121,17 +121,7 @@ export default class extends WebpackComponent {
             "plugins": [
 
                 // this._getDefinePlugin(),
-                //
-                // new CopyPlugin( {
-                //     "patterns": [
-                //         {
-                //             "from": "public",
-                //             "globOptions": {
-                //                 "ignore": [ "**/index.html" ],
-                //             },
-                //         },
-                //     ],
-                // } ),
+                // this._getCopyPlugin(),
             ],
         };
     }

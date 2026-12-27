@@ -76,7 +76,11 @@ export default class extends WebpackComponent {
             },
 
             "optimization": {
-                "minimizer": [ this._getTerserPlugin() ],
+                "minimizer": [
+
+                    //
+                    this._getTerserPlugin(),
+                ],
                 "runtimeChunk": true,
             },
 
@@ -104,6 +108,8 @@ export default class extends WebpackComponent {
             },
 
             "plugins": [
+                this._getDefinePlugin(),
+
                 {
                     "apply": compiler => {
                         if ( !this.isDevServer ) return;
@@ -119,8 +125,6 @@ export default class extends WebpackComponent {
                         } );
                     },
                 },
-
-                this._getDefinePlugin(),
             ],
         };
     }
