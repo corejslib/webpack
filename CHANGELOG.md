@@ -1,5 +1,37 @@
 # Changelog
 
+### v1.12.1 (2026-12-28)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: clean up webpack component plugin configuration (● [19f0b6e](https://github.com/corejslib/webpack/commit/19f0b6e); 👬 zdm)
+
+- \[PATCH] refactor: extract CSS minimizer configuration helper (● [2f913c2](https://github.com/corejslib/webpack/commit/2f913c2); 👬 zdm)
+
+- \[PATCH] refactor: extract html and copy plugin configuration (● [1e6ef0d](https://github.com/corejslib/webpack/commit/1e6ef0d); 👬 zdm)
+
+- \[PATCH] refactor: extract MiniCssExtractPlugin configuration (● [a7d5696](https://github.com/corejslib/webpack/commit/a7d5696); 👬 zdm)
+
+- \[PATCH] refactor: extract webpack loader configurations (● [aca323d](https://github.com/corejslib/webpack/commit/aca323d); 👬 zdm)
+
+- \[PATCH] refactor: extract webpack loaders into reusable methods (● [da2d702](https://github.com/corejslib/webpack/commit/da2d702); 👬 zdm)
+
+- \[PATCH] refactor: extract webpack plugin factories (● [849e271](https://github.com/corejslib/webpack/commit/849e271); 👬 zdm)
+
+- \[PATCH] refactor: make DefinePlugin options method private (● [27f7089](https://github.com/corejslib/webpack/commit/27f7089); 👬 zdm)
+
+- \[PATCH] refactor: make dev server asset writes asynchronous (● [8667540](https://github.com/corejslib/webpack/commit/8667540); 👬 zdm)
+
+- \[PATCH] refactor: move css loader rules into the loaders mixin (● [835df9d](https://github.com/corejslib/webpack/commit/835df9d); 👬 zdm)
+
+- \[PATCH] refactor: remove extra blank line in worker rule (● [e4dac44](https://github.com/corejslib/webpack/commit/e4dac44); 👬 zdm)
+
+- \[PATCH] refactor: reuse shared javascript loader configuration (● [277f27e](https://github.com/corejslib/webpack/commit/277f27e); 👬 zdm)
+
+- \[PATCH] refactor: split webpack component functionality into mixins (● [5aa5897](https://github.com/corejslib/webpack/commit/5aa5897); 👬 zdm)
+
+Compare with the previous release: [v1.12.0...v1.12.1](https://github.com/corejslib/webpack/compare/v1.12.0...v1.12.1)
+
 ### v1.12.0 (2026-12-27)
 
 **New features**:
