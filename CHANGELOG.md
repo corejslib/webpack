@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.12.2 (2026-12-28)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: extract node loader and standardize javascript loader naming (● [9e6ef82](https://github.com/corejslib/webpack/commit/9e6ef82); 👬 zdm)
+
+- \[PATCH] refactor: reorder css loader configuration (● [474704c](https://github.com/corejslib/webpack/commit/474704c); 👬 zdm)
+
+- \[PATCH] refactor: separate web worker loader configuration (● [a8a28f4](https://github.com/corejslib/webpack/commit/a8a28f4); 👬 zdm)
+
+Compare with the previous release: [v1.12.1...v1.12.2](https://github.com/corejslib/webpack/compare/v1.12.1...v1.12.2)
+
 ### v1.12.1 (2026-12-28)
 
 **Code refactoring**:
