@@ -101,6 +101,9 @@ export default class extends WebpackComponent {
             "module": {
                 "rules": [
 
+                    // web-worker
+                    this._getWebWorkerLoaders(),
+
                     // javascript
                     this._getJavascriptLoaders(),
 
