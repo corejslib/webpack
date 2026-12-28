@@ -56,7 +56,9 @@ export default class extends WebpackComponent {
                 "modules": this.webpackResolveModules,
             },
 
-            "resolveLoader": { "modules": this.webpackResolveLoaderModules },
+            "resolveLoader": {
+                "modules": this.webpackResolveLoaderModules,
+            },
 
             "optimization": {
                 "splitChunks": {
@@ -75,31 +77,15 @@ export default class extends WebpackComponent {
             "module": {
                 "rules": [
 
-                    // web-worker
+                    //
                     this._getWebWorkerRule(),
-
-                    // javascript
                     this._getJavascriptRule(),
-
-                    // css
                     this._getCssRule(),
-
-                    // images
                     this._getImagesRule(),
-
-                    // media
                     this._getMediaRule(),
-
-                    // fonts
                     this._getFontsRule(),
-
-                    // .po
                     this._getPoRule(),
-
-                    // .json
                     this._getJsonRule(),
-
-                    // .yaml
                     this._getYamlRule(),
                 ],
             },
