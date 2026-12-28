@@ -8,6 +8,8 @@
     - type: "null"
     - type: object
       properties:
+        maxEntrypointSize: { type: string, format: digital-size }
+        maxAssetSize: { type: string, format: digital-size }
         webpackDevServer:
           anyOf:
             - type: "null"
@@ -31,7 +33,7 @@
               additionalProperties: false
               required: []
 
-      required: []
+      required: [maxEntrypointSize, maxAssetSize]
 
 - $id: config
   type: ["null", object]

@@ -1,0 +1,19 @@
+env: ~
+
+build:
+  # total size of the files required to start an entrypoint
+  maxEntrypointSize: 750 KB
+
+  # size of a single emitted asset
+  maxAssetSize: 500 KB
+
+  webpackDevServer:
+    proxyUrl: ~
+    historyApiFallback: false
+    historyApiBypassPatterns: ~
+    https:
+      domain: ~
+      cert: ~
+      key: ~
+
+config: ~
