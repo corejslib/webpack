@@ -88,7 +88,7 @@ export default class extends WebpackComponent {
                 "rules": [
 
                     // javascript
-                    this._getJavascriptLoaders(),
+                    this._getJavascriptRule(),
                 ],
             },
 

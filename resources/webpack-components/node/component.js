@@ -72,10 +72,10 @@ export default class extends WebpackComponent {
                 "rules": [
 
                     // javascript
-                    this._getJavascriptLoaders(),
+                    this._getJavascriptRule(),
 
                     // node
-                    this._getNodeLoaders(),
+                    this._getNodeRule(),
                 ],
             },
 
@@ -87,7 +87,7 @@ export default class extends WebpackComponent {
         };
     }
 
-    _getNodeLoaders () {
+    _getNodeRule () {
         return {
             "test": /\.node$/v,
             "loader": "node-loader",

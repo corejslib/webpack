@@ -76,31 +76,31 @@ export default class extends WebpackComponent {
                 "rules": [
 
                     // web-worker
-                    this._getWebWorkerLoaders(),
+                    this._getWebWorkerRule(),
 
                     // javascript
-                    this._getJavascriptLoaders(),
+                    this._getJavascriptRule(),
 
                     // css
-                    this._getCssLoaders(),
+                    this._getCssRule(),
 
                     // images
-                    this._getImagesLoaders(),
+                    this._getImagesRule(),
 
                     // media
-                    this._getMediaLoaders(),
+                    this._getMediaRule(),
 
                     // fonts
-                    this._getFontsLoaders(),
+                    this._getFontsRule(),
 
                     // .po
-                    this._getPoLoaders(),
+                    this._getPoRule(),
 
                     // .json
-                    this._getJsonLoaders(),
+                    this._getJsonRule(),
 
                     // .yaml
-                    this._getYamlLoaders(),
+                    this._getYamlRule(),
                 ],
             },
 
