@@ -107,6 +107,9 @@ export default class extends WebpackComponent {
                     // javascript
                     this._getJavascriptLoaders(),
 
+                    // css
+                    this._getCssLoaders(),
+
                     // images
                     this._getImagesLoaders(),
 
@@ -115,9 +118,6 @@ export default class extends WebpackComponent {
 
                     // fonts
                     this._getFontsLoaders(),
-
-                    // css
-                    this._getCssLoaders(),
 
                     // .po
                     this._getPoLoaders(),
