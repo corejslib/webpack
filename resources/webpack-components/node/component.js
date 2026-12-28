@@ -61,27 +61,7 @@ export default class extends WebpackComponent {
 
             "optimization": {
                 "splitChunks": {
-                    "cacheGroups": {
-                        "vendors": {
-                            "name": "vendors",
-                            "test": /[\/\\]node_modules[\/\\]/v,
-                            "priority": -10,
-                            "chunks": "initial",
-                        },
-                        "firebase": {
-                            "name": "firebase",
-                            "test": /@firebase[\/\\]/v,
-                            "priority": -9,
-                            "chunks": "all",
-                        },
-                        "common": {
-                            "name": "common",
-                            "minChunks": 2,
-                            "priority": -20,
-                            "chunks": "initial",
-                            "reuseExistingChunk": true,
-                        },
-                    },
+                    "cacheGroups": this._getChunks(),
                 },
 
                 "minimizer": [ this._getTerserPlugin() ],
