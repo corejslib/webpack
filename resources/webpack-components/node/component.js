@@ -91,30 +91,11 @@ export default class extends WebpackComponent {
             "module": {
                 "rules": [
 
-                    // js
-                    {
-                        "test": /\.[cm]?jsx?$/v,
-                        "resolve": {
-                            "fullySpecified": false,
-                        },
+                    // javascript
+                    this._getJavascriptLoaders(),
 
-                        "use": [
-                            {
-                                "loader": "babel-loader",
-                                "options": this.webpackBabelOptions,
-                            },
-                            {
-                                "loader": "webpack-preprocessor-loader",
-                                "options": this.webpackPreprocessorOptions,
-                            },
-                        ],
-                    },
-
-                    // *.node
-                    {
-                        "test": /\.node$/v,
-                        "loader": "node-loader",
-                    },
+                    // node
+                    this._getNodeLoaders(),
                 ],
             },
 
@@ -123,6 +104,13 @@ export default class extends WebpackComponent {
                 // this._getDefinePlugin(),
                 // this._getCopyPlugin(),
             ],
+        };
+    }
+
+    _getNodeLoaders () {
+        return {
+            "test": /\.node$/v,
+            "loader": "node-loader",
         };
     }
 }
