@@ -14,6 +14,11 @@ const cli = {
             "default": "production",
             "schema": { "enum": [ "development", "production" ] },
         },
+        "config": {
+            "short": "C",
+            "description": "Environment config name",
+            "schema": { "type": "string" },
+        },
         "cordova": {
             "description": "Build for cordova",
             "default": false,
@@ -75,6 +80,7 @@ const { "default": Webpack } = await import( "#lib/webpack" );
 
 const webpack = new Webpack( process.cli.arguments.command, {
     "mode": process.cli.options.mode,
+    "configName": process.cli.options.config,
     "useAnalyzer": process.cli.options.analyzer,
     "useCache": process.cli.options.cache,
     "clearCache": process.cli.options[ "clear-cache" ],
