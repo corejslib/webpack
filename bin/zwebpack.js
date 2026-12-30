@@ -60,8 +60,8 @@ const cli = {
             "default": 443,
             "schema": { "type": "integer", "format": "random-ip-port" },
         },
-        "proxy-url": {
-            "description": "Proxy URL",
+        "backend-url": {
+            "description": "Backend URL",
             "schema": { "type": "string", "format": "uri" },
         },
     },
@@ -88,7 +88,7 @@ const webpack = new Webpack( process.cli.arguments.command, {
     "listen": process.cli.options.listen,
     "httpPort": process.cli.options[ "http-port" ],
     "httpsPort": process.cli.options[ "https-port" ],
-    "proxyUrl": process.cli.options[ "proxy-url" ],
+    "backendUrl": process.cli.options[ "backend-url" ],
 } );
 
 webpack.run();

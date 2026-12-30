@@ -1,5 +1,5 @@
 devServer:
-  proxyUrl: ~
+  backendUrl: ~
   historyApiFallback: false
   historyApiBypassPatterns: ~
   https:
