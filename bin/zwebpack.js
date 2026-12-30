@@ -15,7 +15,6 @@ const cli = {
             "schema": { "enum": [ "development", "production" ] },
         },
         "config": {
-            "short": "C",
             "description": "Environment config name",
             "schema": { "type": "string" },
         },
