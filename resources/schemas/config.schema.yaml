@@ -3,7 +3,10 @@
     - type: "null"
     - type: object
       properties:
-        proxyUrl: { type: string, format: url }
+        proxyUrl:
+          anyOf:
+            - type: "null"
+            - { type: string, format: url }
         historyApiFallback: { type: boolean }
         historyApiBypassPatterns:
           anyOf:
