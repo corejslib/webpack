@@ -15,6 +15,7 @@ const cli = {
             "schema": { "enum": [ "development", "production" ] },
         },
         "config": {
+            "short": "c",
             "description": "Environment config name",
             "schema": { "type": "string" },
         },
@@ -36,7 +37,7 @@ const cli = {
             "schema": { "type": "boolean" },
         },
         "clear-cache": {
-            "short": "c",
+            "short": "D",
             "description": "Clear webpack cache",
             "default": false,
             "schema": { "type": "boolean" },
