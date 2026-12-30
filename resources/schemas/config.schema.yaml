@@ -1,7 +1,27 @@
+- $id: devServer
+  anyOf:
+    - type: "null"
+    - type: object
+      properties:
+        proxyUrl: { type: string, format: url }
+        historyApiFallback: { type: boolean }
+        historyApiBypassPatterns:
+          anyOf:
+            - type: "null"
+            - type: array
+              items: { type: string, format: glob-pattern }
+        https:
+          type: object
+          properties:
+            domain: { type: ["null", string] }
+            cert: { type: ["null", string] }
+            key: { type: ["null", string] }
+          additionalProperties: false
+      additionalProperties: false
+      required: []
+
 - $id: env
-  type: object
-  properties: {}
-  required: []
+  type: ["null", object]
 
 - $id: build
   anyOf:
@@ -10,29 +30,6 @@
       properties:
         maxEntrypointSize: { type: string, format: digital-size }
         maxAssetSize: { type: string, format: digital-size }
-        webpackDevServer:
-          anyOf:
-            - type: "null"
-            - type: object
-              properties:
-                proxyUrl: { type: string, format: url }
-                historyApiFallback: { type: boolean }
-                historyApiBypassPatterns:
-                  anyOf:
-                    - type: "null"
-                    - type: array
-                      items: { type: string, format: glob-pattern }
-                https:
-                  type: object
-                  properties:
-                    domain: { type: ["null", string] }
-                    cert: { type: ["null", string] }
-                    key: { type: ["null", string] }
-                  additionalProperties: false
-
-              additionalProperties: false
-              required: []
-
       required: [maxEntrypointSize, maxAssetSize]
 
 - $id: config

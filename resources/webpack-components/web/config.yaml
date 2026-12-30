@@ -1,8 +1,9 @@
+devServer:
+  historyApiFallback: false
+  historyApiBypassPatterns: ~
+
 env: ~
 
-build:
-  webpackDevServer:
-    historyApiFallback: false
-    historyApiBypassPatterns: ~
+build: ~
 
 config: ~
