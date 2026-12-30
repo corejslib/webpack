@@ -1,7 +1,5 @@
 devServer:
   backendUrl: ~
-  historyApiFallback: false
-  historyApiBypassPatterns: ~
   https:
     domain: ~
     cert: ~
