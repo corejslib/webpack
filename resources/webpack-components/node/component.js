@@ -16,7 +16,7 @@ export default class extends WebpackComponent {
     }
 
     // protected
-    _buildWebpackConfig () {
+    async _buildWebpackConfig () {
         return {
             "target": "node", // "browserslist"
             "mode": this.mode,

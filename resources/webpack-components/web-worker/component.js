@@ -31,7 +31,7 @@ export default class extends WebpackComponent {
     }
 
     // protected
-    _buildWebpackConfig () {
+    async _buildWebpackConfig () {
         return {
             "target": "webworker",
             "mode": this.mode,
