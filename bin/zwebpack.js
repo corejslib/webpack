@@ -37,7 +37,7 @@ const cli = {
             "schema": { "type": "boolean" },
         },
         "clear-cache": {
-            "short": "D",
+            "short": "d",
             "description": "Clear webpack cache",
             "default": false,
             "schema": { "type": "boolean" },
