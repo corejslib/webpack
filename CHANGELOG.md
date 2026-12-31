@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.13.1 (2026-12-31)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix webpack config (● [ce9d48a](https://github.com/corejslib/webpack/commit/ce9d48a); 👬 zdm)
+
+Compare with the previous release: [v1.13.0...v1.13.1](https://github.com/corejslib/webpack/compare/v1.13.0...v1.13.1)
+
 ### v1.13.0 (2026-12-31)
 
 **New features**:
