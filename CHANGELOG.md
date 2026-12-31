@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.13.0 (2026-12-31)
+
+**New features**:
+
+- \[MINOR] feat: add named environment config support (● [446cc97](https://github.com/corejslib/webpack/commit/446cc97); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix webpack config (● [0a913dc](https://github.com/corejslib/webpack/commit/0a913dc), [c6364d1](https://github.com/corejslib/webpack/commit/c6364d1), [c4f3e0c](https://github.com/corejslib/webpack/commit/c4f3e0c), [2c033b3](https://github.com/corejslib/webpack/commit/2c033b3), [956a966](https://github.com/corejslib/webpack/commit/956a966), and more...; 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: centralize webpack split chunk configuration (● [a4ff854](https://github.com/corejslib/webpack/commit/a4ff854); 👬 zdm)
+
+Compare with the previous release: [v1.12.2...v1.13.0](https://github.com/corejslib/webpack/compare/v1.12.2...v1.13.0)
+
 ### v1.12.2 (2026-12-28)
 
 **Code refactoring**:
