@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.14.0 (2027-01-02)
+
+**New features**:
+
+- \[MINOR] feat: add certificate domain detection (● [a3a2fa2](https://github.com/corejslib/webpack/commit/a3a2fa2); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix webpack config (● [7440e89](https://github.com/corejslib/webpack/commit/7440e89), [1f53fff](https://github.com/corejslib/webpack/commit/1f53fff); 👬 zdm)
+
+Compare with the previous release: [v1.13.1...v1.14.0](https://github.com/corejslib/webpack/compare/v1.13.1...v1.14.0)
+
 ### v1.13.1 (2026-12-31)
 
 **Bug fixes**:
