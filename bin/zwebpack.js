@@ -46,7 +46,7 @@ const cli = {
             "short": "l",
             "description": "Development server listen IP address",
             "default": "0.0.0.0",
-            "schema": { "type": "string", "format": "ip-address" },
+            "schema": { "type": "string", "format": "hostname" },
         },
         "http-port": {
             "short": "p",

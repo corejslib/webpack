@@ -3,6 +3,11 @@
     - type: "null"
     - type: object
       properties:
+        listen: { type: string, format: hostname }
+        httpPort: { type: integer, format: random-ip-port }
+        httpsPort: { type: integer, format: random-ip-port }
+        certificate: { type: ["null", string] }
+        privateKey: { type: ["null", string] }
         backendUrl:
           anyOf:
             - type: "null"
@@ -13,15 +18,8 @@
             - type: "null"
             - type: array
               items: { type: string, format: glob-pattern }
-        https:
-          type: object
-          properties:
-            domain: { type: ["null", string] }
-            cert: { type: ["null", string] }
-            key: { type: ["null", string] }
-          additionalProperties: false
       additionalProperties: false
-      required: []
+      required: [listen, httpPort, httpsPort]
 
 - $id: env
   type: ["null", object]
